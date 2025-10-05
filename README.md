@@ -2,6 +2,13 @@
 
 Native macOS application launcher for Rithmic RTrader Pro running via Wine.
 
+⚠️ **IMPORTANT**: Please read [DISCLAIMER.md](DISCLAIMER.md) before using this launcher.
+
+## Tested Versions
+
+- **Wine**: 10.0
+- **RTrader Pro**: 17.79.0.0 (latest tested, may work with other versions)
+
 ## What's Included
 
 - **RTrader Pro.app** - macOS application bundle with icon
@@ -79,6 +86,18 @@ In Activity Monitor, search for: `Rithmic` or `wine`
 - **Icon format**: `.icns` (extracted from Windows executable)
 - **Bundle identifier**: `com.rithmic.rtrader`
 
+## Disclaimer & Legal
+
+**THIS LAUNCHER IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.**
+
+- This repository contains ONLY a launcher wrapper - no proprietary software
+- Not affiliated with, endorsed by, or associated with Rithmic LLC or Omnesys Technologies, Inc.
+- Users must obtain their own valid RTrader Pro license from Rithmic
+- No liability for trading losses, damages, or any consequences of use
+- See [DISCLAIMER.md](DISCLAIMER.md) for complete legal notices
+
 ## License
 
-This is a launcher wrapper. RTrader Pro is proprietary software owned by Rithmic LLC.
+This launcher wrapper is licensed under the MIT License - see [LICENSE](LICENSE) for details.
+
+**Note**: RTrader Pro is proprietary software owned by Rithmic LLC and Omnesys Technologies, Inc. This launcher does not include or distribute any proprietary software.
