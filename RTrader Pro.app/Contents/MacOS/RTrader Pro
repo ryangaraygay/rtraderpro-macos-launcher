@@ -1,0 +1,3 @@
+#!/bin/bash
+cd "/Users/ryangaraygay/.wine/drive_c/Program Files (x86)/Rithmic/Rithmic Trader Pro"
+exec /usr/local/bin/wine "Rithmic Trader Pro.exe"
