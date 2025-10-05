@@ -7,7 +7,14 @@ Native macOS application launcher for Rithmic RTrader Pro running via Wine.
 ## Tested Versions
 
 - **Wine**: 10.0
-- **RTrader Pro**: 17.79.0.0 (latest tested, may work with other versions)
+- **RTrader Pro**: 17.79.0.0
+
+⚠️ **Compatibility Notice**:
+- RTrader Pro is **NOT officially supported** on Wine by Rithmic
+- Compatibility is **NOT guaranteed** and may break with any update
+- Only **limited features** have been tested by the author (risk parameters, liquidations, locks)
+- **Trading features are UNTESTED** - do not rely on this for actual trading
+- See [DISCLAIMER.md](DISCLAIMER.md) for complete details on tested vs untested features
 
 ## What's Included
 
@@ -90,11 +97,15 @@ In Activity Monitor, search for: `Rithmic` or `wine`
 
 **THIS LAUNCHER IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND.**
 
+⚠️ **CRITICAL**: The author is **NOT RESPONSIBLE** for any financial losses, trading errors, or damages resulting from use of this launcher, Wine, or RTrader Pro.
+
 - This repository contains ONLY a launcher wrapper - no proprietary software
 - Not affiliated with, endorsed by, or associated with Rithmic LLC or Omnesys Technologies, Inc.
 - Users must obtain their own valid RTrader Pro license from Rithmic
-- No liability for trading losses, damages, or any consequences of use
-- See [DISCLAIMER.md](DISCLAIMER.md) for complete legal notices
+- **ALL financial losses are solely your responsibility**
+- RTrader Pro on Wine is **NOT officially supported** - use at your own risk
+- Most trading features are **UNTESTED** by the author
+- See [DISCLAIMER.md](DISCLAIMER.md) for complete legal notices and tested features
 
 ## License
 
