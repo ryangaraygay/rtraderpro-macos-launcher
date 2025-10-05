@@ -1,3 +1,4 @@
 #!/bin/bash
-cd "/Users/ryangaraygay/.wine/drive_c/Program Files (x86)/Rithmic/Rithmic Trader Pro"
-exec /usr/local/bin/wine "Rithmic Trader Pro.exe"
+WINE=$(command -v wine || echo "/usr/local/bin/wine")
+cd "$HOME/.wine/drive_c/Program Files (x86)/Rithmic/Rithmic Trader Pro"
+exec "$WINE" "Rithmic Trader Pro.exe"
